@@ -1,5 +1,9 @@
 # One Sentence to Grow AgentQuest
 
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/diego1136-prog/makefun-agentquest-20261208/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/diego1136-prog/makefun-agentquest-20261208/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+
 A proposta faz o check-in diário abrir diretamente a próxima ação pendente de uma missão em andamento que já conta para um badge. Retomar de onde parou dá ao jogador um motivo para voltar no dia seguinte e ajuda a concluir mais missões que rendem badges.
 
 ## Execução
